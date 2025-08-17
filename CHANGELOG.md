@@ -6,3 +6,4 @@
 - 2025-08-11: add metadata generation script
 - 2025-08-11: bump dependency versions
 - 2025-08-11: reduce contract size
+- 2025-08-17: add events for tracking
