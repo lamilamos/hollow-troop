@@ -8,3 +8,4 @@
 - 2025-08-11: reduce contract size
 - 2025-08-17: add events for tracking
 - 2025-08-17: refactor contract for gas efficiency
+- 2025-08-18: add events for tracking
