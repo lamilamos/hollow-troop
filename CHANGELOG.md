@@ -10,3 +10,4 @@
 - 2025-08-17: refactor contract for gas efficiency
 - 2025-08-18: add events for tracking
 - 2025-08-18: add tests for the allowlist
+- 2025-08-18: wire up wallet connect
