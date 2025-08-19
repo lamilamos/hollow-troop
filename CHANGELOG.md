@@ -11,3 +11,4 @@
 - 2025-08-18: add events for tracking
 - 2025-08-18: add tests for the allowlist
 - 2025-08-18: wire up wallet connect
+- 2025-08-19: optimize tokenURI loop
